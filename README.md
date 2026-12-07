@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NortonJyC/JAMY-Release/releases"><img src="release/assets/jamy-download.svg" alt="下载 JAMY · Windows" width="200" height="44" /></a>
+  <a href="https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.20"><img src="release/assets/jamy-download.svg" alt="下载 JAMY · Windows" width="200" height="44" /></a>
   &nbsp;
   <a href="https://jamy-asset-manager.nortoncjy148.chatgpt.site/"><img src="release/assets/jamy-website.svg" alt="探索 JAMY 官网" width="144" height="44" /></a>
 </p>
@@ -42,9 +42,17 @@
 
 <p align="center"><sub>Windows 3.1.13 · 免费测试发布 · 默认亮色 · 实际 GLB 模型与图片样例库</sub></p>
 
-> **现在下载的是 3.1.13 免费测试版本。** AI 图片分析与搜索仍带有 Beta 使用边界。安装前请备份已有素材库；升级后的库不能直接交给旧版打开。[版本说明](release/3.1.13.md) · [安装包与校验值](https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.13)
+> **当前下载为 JAMY 3.1.20 Windows 免费测试版（r7）。** 升级前请备份素材原件与资源库记录。 [???? SHA-256](https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.20)
 
-**2026-10-30 更新构建**：新增包内 29 章离线手册，首次启动使用简短的“免费测试说明”；版本号仍为 3.1.13。已下载 10 月 29 日包的用户，可重新下载本次更新包。
+## 3.1.20 更新与实际用法
+
+- **用 Codex 或 Claude Code 连上 JAMY。** 在库里选 1–12 张图，打开「外部智能体选图 / 标签建议」并授权，再给同一台电脑上的客户端配置 MCP 连接。比如说“帮我挑一张左边能放标题的图”，再回到 JAMY 看候选图和每张的理由，自己定稿。
+- **想起用途，也能找回图。** 如果你给素材标过“海报”，备注里写过“左侧留白”，选中项目或文件夹，在「用途检索」输入“海报 左侧留白”，就能看到匹配的图和当时写的原文。
+- **给一批素材一起做笔记。** 最多选 200 项，一次追加共同标签“春季海报”或备注“客户已选”。原有标签和备注会保留，重开 JAMY 后也能用这些词搜回这批素材。
+- **逐张挑选智能体给的标签。** 比如它建议“草地、蓝天、无人”，你可以去掉不合适的词再保存。之后在「智能体标签记录」能看见这批实际加了什么，也能整批撤销，保留原有标签。
+- **找不到按钮时按 Ctrl+K。** 顶栏和侧栏收起了部分操作。在主窗口搜“备份”可直达备份设置，在图片查看器搜“放大”可放大当前图片。命令暂时用不了时，面板会说明原因。
+- **导入时查到是哪份文件。** 拖入文件夹或一批素材后，可在导入结果里翻看本次判定为内容重复的文件名。如果文件已移走等原因导致导入失败，也能看到文件名和具体原因。
+- **在快捷窗口搜索时更快看到缩略图。** JAMY 减少了显示缩略图前的重复文件检查。如果缩略图恢复记录被写成全零，符合自动恢复条件时，JAMY 会在启动时保留损坏记录并恢复显示，省去反复点「重试缩略图」。
 
 <br />
 
@@ -178,12 +186,9 @@
 
 ## 让下一次创作，从这里开始。
 
-本次发布 **JAMY 3.1.13 免费测试版（Windows）**。安装包通过本仓库 **GitHub Releases** 分发，不计入 Git 源码历史。安装前关闭旧版 JAMY；此包尚未进行数字签名。升级前请独立备份素材原件与资源库记录。
-
-普通用户只需下载并安装 `JAMY_Install_3.1.13.exe`。同页的 [`JAMY_ThirdParty_Source_3.1.13.zip`](https://github.com/NortonJyC/JAMY-Release/releases/download/v3.1.13/JAMY_ThirdParty_Source_3.1.13.zip) 是第三方组件源码、构建配方与许可附件，**无需安装**，不包含 JAMY 业务源码或用户素材。
-
+当前提供 **JAMY 3.1.20 免费测试版（Windows）**。安装前请关闭旧版 JAMY，并备份素材原件与资源库记录。\n\n[JAMY_Install_3.1.20.exe](https://github.com/NortonJyC/JAMY-Release/releases/download/v3.1.20/JAMY_Install_3.1.20.exe) 是 Windows 安装包。 [???????](https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.20) · [上一版 3.1.13](https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.13)\n\n第三方组件源码与许可材料沿用 3.1.13 的 [ZIP 附件](https://github.com/NortonJyC/JAMY-Release/releases/download/v3.1.13/JAMY_ThirdParty_Source_3.1.13.zip)，无需安装。\n
 <p>
-  <a href="https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.13"><strong>下载 JAMY 3.1.13 →</strong></a>
+  <a href="https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.20"><strong>下载 JAMY 3.1.20 →</strong></a>
   &nbsp; &nbsp;
   <a href="release/CHANGELOG.md">查看更新记录</a>
   &nbsp; &nbsp;
