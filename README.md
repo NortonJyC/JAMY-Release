@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.22"><img src="release/assets/jamy-download.svg" alt="下载 JAMY · Windows" width="200" height="44" /></a>
+  <a href="https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.23"><img src="release/assets/jamy-download.svg" alt="下载 JAMY · Windows" width="200" height="44" /></a>
   &nbsp;
   <a href="https://jamy-asset-manager.nortoncjy148.chatgpt.site/"><img src="release/assets/jamy-website.svg" alt="探索 JAMY 官网" width="144" height="44" /></a>
 </p>
@@ -42,17 +42,15 @@
 
 <p align="center"><sub>Windows 3.1.13 · 免费测试发布 · 默认亮色 · 实际 GLB 模型与图片样例库</sub></p>
 
-> **当前下载为 JAMY 3.1.22 Windows 免费测试版。** 从旧版升级需手动安装，请先备份素材原件与资源库记录。 [安装包与 SHA-256](https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.22)
+> **当前下载为 JAMY 3.1.23 Windows 免费测试版。** 使用 3.1.22 的用户可在「设置 → 关于软件 → 版本更新」检查更新，也可下载安装包。升级前请备份素材原件与资源库记录。 [安装包与 SHA-256](https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.23)
 
-## 3.1.22 更新与实际用法
+## 3.1.23 更新与实际用法
 
-- 在同一局域网配对后，从「存储空间」选“库名（共享）”，就能在主窗口查看同事电脑上的缩略图、进入文件夹并搜索素材。
-- 在共享库多选主机已开放原件的素材，点「取到项目」。取回的副本离线也能用。
-- 点最小化按钮左边的小箭头，可收起搜索、工具栏和文件夹路径。侧栏可以单独收起，展开后还能接着浏览。
-- 选中图片再收起详情，瀑布流缩略图不再左右跳动。
-- 预览图片时从托盘退出，点「取消」回到原图和原缩放，点「退出」可关闭软件。
-- 拖动搜索框右边的空白处可移动窗口，双击可最大化或还原。和浏览器并排时，JAMY 窗口可以调得更窄。
-- 从旧版升级到 3.1.22 需手动安装。以后有更高公开版本时，可在「设置 → 关于软件 → 版本更新」查看改动、下载或重试。点「重启并更新」后，等待备份等任务结束再安装，随后可重新打开原库。
+- 在本地库选中素材，底部的半透明浮栏会居中显示，能透出背后的缩略图。窄窗下仍可点「更多」和「取消」。
+- 在本地库或共享库切到「显示 → 瀑布流」，再勾选「瀑布流画廊」。图片保留原图比例，悬停可看名称。
+- 展开多层文件夹，侧栏会用圆角分支线连接各层。选中目录后，通往该目录的路径会亮起。
+- 同时收起侧栏和顶栏后，缩略图默认隐藏格式角标。可在「显示」里关闭这项偏好。
+- 关联外部目录异常时，可从任务面板、侧栏或当前目录重新检查。确认目录确实缺失后，可清理索引，磁盘原件会保留。
 
 <br />
 
@@ -188,12 +186,12 @@
 
 下载 Windows 安装包前，请关闭旧版 JAMY，并备份素材原件与资源库记录。
 
-[JAMY_Install_3.1.22.exe](https://github.com/NortonJyC/JAMY-Release/releases/download/v3.1.22/JAMY_Install_3.1.22.exe) ? [SHA-256](https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.22) ? [上一版 3.1.20](https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.20)
+[JAMY_Install_3.1.23.exe](https://github.com/NortonJyC/JAMY-Release/releases/download/v3.1.23/JAMY_Install_3.1.23.exe) · [SHA-256](https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.23) · [上一版 3.1.22](https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.22)
 
 [第三方组件源码与许可](https://github.com/NortonJyC/JAMY-Release/releases/download/v3.1.13/JAMY_ThirdParty_Source_3.1.13.zip)，无需安装。
 
 <p>
-  <a href="https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.22"><strong>下载 JAMY 3.1.22 →</strong></a>
+  <a href="https://github.com/NortonJyC/JAMY-Release/releases/tag/v3.1.23"><strong>下载 JAMY 3.1.23 →</strong></a>
   &nbsp; &nbsp;
   <a href="release/CHANGELOG.md">查看更新记录</a>
   &nbsp; &nbsp;
